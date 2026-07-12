@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+E:\Algoritma Struktur Data\Tugas_Akhir_Algoritma_Semester2\Monetra\.metadata\.plugins\org.eclipse.jdt.core
+3849049341.index
+1095573221.index
+1865797976.index
